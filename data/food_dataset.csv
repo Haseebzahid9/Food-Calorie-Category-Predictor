@@ -1,0 +1,501 @@
+Food_Name,Protein,Carbohydrates,Fat,Fiber,Sugar,Calories,Category
+Scrambled Eggs (var151),13.5,1.5,9.6,0.0,1.1,158.8,Medium Calories
+Yogurt Parfait,8.0,28.0,5.0,1.5,20.0,190.0,Medium Calories
+Tuna Salad (var164),20.9,5.1,10.6,1.0,2.6,195.5,Medium Calories
+Crackers,4.0,22.0,5.0,1.0,2.0,150.0,Medium Calories
+Cod,20.0,0.0,0.7,0.0,0.0,82.0,Low Calories
+Beef Stew (var184),17.1,13.9,7.7,2.6,3.9,212.4,Medium Calories
+Spaghetti Bolognese (var167),20.9,46.8,12.5,3.2,4.8,383.6,High Calories
+Beef Stew,18.0,15.0,8.0,2.5,4.0,205.0,Medium Calories
+Creme Brulee,5.0,22.0,18.0,0.0,20.0,268.0,High Calories
+Coconut Meat (var240),3.4,15.8,35.3,9.2,6.6,340.5,High Calories
+Peach,0.9,9.5,0.3,1.5,8.4,39.0,Low Calories
+Quinoa Salad,8.0,20.0,7.0,3.5,3.0,180.0,Medium Calories
+Almonds (var196),19.6,23.6,46.8,12.2,4.5,539.4,High Calories
+Orange Juice,0.7,10.4,0.2,0.2,8.4,45.0,Low Calories
+Paella (var161),17.2,33.0,10.7,1.6,2.8,319.6,High Calories
+Peanuts (var178),24.7,16.6,51.3,8.6,4.2,582.4,High Calories
+Ciabatta (var285),4.7,21.1,1.5,1.1,0.5,119.6,Low Calories
+Sweet Potato,1.6,20.1,0.1,3.0,4.2,86.0,Low Calories
+Nachos (var106),4.1,17.0,9.7,1.6,0.9,168.4,Medium Calories
+Baguette (var198),3.7,26.5,0.6,0.9,1.0,114.2,Medium Calories
+Kimchi (var280),2.0,3.7,0.5,2.1,1.9,21.4,Low Calories
+Spinach (var281),2.8,3.5,0.4,2.4,0.4,22.0,Low Calories
+Black Bean Bowl (var70),13.0,21.0,3.7,7.7,2.8,163.8,Medium Calories
+Spinach (var146),3.1,3.5,0.4,2.4,0.4,21.5,Low Calories
+Cheese Omelette,18.0,2.0,16.0,0.0,1.5,230.0,Medium Calories
+Oatmeal (var251),5.9,25.6,3.7,4.2,0.5,147.6,Medium Calories
+Tomato (var287),0.8,3.6,0.2,1.1,2.7,16.9,Low Calories
+Sweet Potato (var1),1.5,18.9,0.1,3.2,4.4,81.0,Low Calories
+Shrimp,24.0,0.9,1.7,0.0,0.0,119.0,Low Calories
+Beef Ribs (var124),25.8,0.0,22.7,0.0,0.0,313.7,High Calories
+Peanut Butter (var265),23.8,20.9,48.0,6.2,8.6,603.7,High Calories
+Whole Milk (var126),3.2,4.7,3.9,0.0,4.8,57.2,Low Calories
+Beef Burger (var230),26.7,37.4,20.9,2.1,6.9,444.1,High Calories
+Moussaka,16.0,16.0,14.0,2.5,4.0,258.0,High Calories
+Orange,0.9,12.0,0.1,2.4,9.4,47.0,Low Calories
+Trail Mix (var123),7.4,39.1,21.2,4.7,17.1,414.3,High Calories
+Cabbage (var199),1.4,6.1,0.1,2.3,3.4,23.3,Low Calories
+Oatmeal,6.0,27.0,3.6,4.0,0.5,158.0,Medium Calories
+Sunflower Seeds,21.0,20.0,51.0,8.6,2.6,584.0,High Calories
+Jello,1.6,18.0,0.1,0.0,16.0,80.0,Low Calories
+Lettuce (var174),1.4,2.7,0.2,1.2,1.9,17.4,Low Calories
+Apple Juice,0.1,11.7,0.1,0.1,10.2,46.0,Low Calories
+Peanuts (var275),24.3,16.5,47.5,7.5,3.7,547.8,High Calories
+Naan Bread,8.0,42.0,5.0,2.0,3.0,262.0,High Calories
+Beetroot,1.7,10.0,0.2,2.8,7.0,43.0,Low Calories
+Avocado Toast,8.0,28.0,14.0,6.0,2.0,270.0,High Calories
+Apple,0.3,14.0,0.2,2.4,10.0,52.0,Low Calories
+Cherry,1.1,12.2,0.2,1.6,8.5,50.0,Low Calories
+Gyoza (var205),6.4,16.3,5.4,1.0,1.6,140.0,Medium Calories
+Carrot,0.9,10.0,0.2,2.8,4.7,41.0,Low Calories
+French Toast,9.0,35.0,11.0,1.5,12.0,280.0,High Calories
+Miso Soup,5.0,7.0,1.5,1.0,2.0,60.0,Low Calories
+Fried Rice,4.5,31.0,5.5,1.0,1.5,194.0,Medium Calories
+Doughnut (var200),3.8,30.3,12.9,0.9,13.6,287.5,High Calories
+Tuna Salad,20.0,5.0,10.0,1.0,2.5,190.0,Medium Calories
+Cheesecake,6.0,36.0,22.0,0.5,25.0,401.0,High Calories
+Trail Mix,8.0,38.0,22.0,4.5,16.0,393.0,High Calories
+Lemon,1.1,9.3,0.3,2.8,2.5,29.0,Low Calories
+Greek Yogurt,10.0,3.6,0.4,0.0,3.2,59.0,Low Calories
+Bagel,10.0,48.0,1.5,2.0,5.0,245.0,Medium Calories
+Caesar Salad (var284),7.6,12.9,14.7,2.3,3.2,216.3,Medium Calories
+Flaxseeds (var52),5.2,8.7,12.8,6.3,0.4,146.7,Medium Calories
+Spaghetti Bolognese (var113),21.0,43.2,11.5,2.9,4.7,349.9,High Calories
+Miso Soup (var273),4.6,7.4,1.5,1.0,2.1,56.9,Low Calories
+Croissant,7.0,46.0,19.0,2.0,9.0,393.0,High Calories
+Chicken Burger,25.0,35.0,18.0,2.0,5.0,420.0,High Calories
+Cottage Cheese (var241),11.8,3.5,4.1,0.0,2.5,105.2,Low Calories
+Fried Chicken,31.0,11.0,17.0,0.8,0.2,320.0,High Calories
+Penne Arrabiata (var28),6.7,43.8,4.7,2.9,4.2,259.5,Medium Calories
+Almond Butter (var181),21.9,19.8,47.0,10.4,4.2,576.8,High Calories
+Grilled Salmon (var142),28.1,0.0,12.7,0.0,0.0,204.1,Medium Calories
+Paella (var131),18.9,34.3,9.6,1.5,3.1,289.5,High Calories
+Cottage Cheese (var67),11.3,3.1,4.4,0.0,2.6,105.2,Low Calories
+Tuna Steak (var80),29.7,0.0,4.6,0.0,0.0,190.6,Medium Calories
+Shawarma (var107),20.7,31.1,16.4,1.9,2.9,371.6,High Calories
+Greek Yogurt (var94),10.7,3.3,0.4,0.0,3.4,60.4,Low Calories
+Waffles (var58),5.6,34.6,9.3,1.1,10.8,262.2,High Calories
+Scrambled Eggs,14.0,1.6,10.0,0.0,1.2,149.0,Medium Calories
+Nachos (var245),3.8,19.4,9.7,1.6,1.0,169.8,Medium Calories
+Pepperoni Pizza (var255),13.9,39.9,14.4,2.1,3.5,324.8,High Calories
+Granola Bar,4.0,33.0,8.0,2.5,16.0,220.0,Medium Calories
+Cereal with Milk,9.0,45.0,4.0,3.0,16.0,260.0,High Calories
+Roasted Chicken (var267),28.9,0.0,7.8,0.0,0.0,172.8,Medium Calories
+Falafel,6.0,18.0,7.0,3.5,2.0,160.0,Medium Calories
+Rice Cakes (var111),2.3,24.4,0.8,0.4,0.3,107.6,Low Calories
+Protein Shake,30.0,15.0,5.0,1.5,8.0,230.0,Medium Calories
+Pho,15.0,34.0,3.0,1.5,3.0,215.0,Medium Calories
+Strawberry (var204),0.9,7.3,0.4,2.1,4.7,30.7,Low Calories
+Avocado Toast (var102),7.7,30.2,14.4,5.6,1.9,250.2,High Calories
+Broccoli (var68),2.9,6.6,0.4,2.7,1.8,36.4,Low Calories
+Avocado (var171),1.9,9.7,15.7,7.2,0.7,156.2,Medium Calories
+Lentil Soup (var262),8.8,19.3,1.6,6.8,3.2,126.8,Medium Calories
+Tuna Salad (var152),20.6,4.7,9.5,1.0,2.6,179.3,Medium Calories
+Avocado (var114),2.1,8.4,16.1,7.1,0.7,167.2,Medium Calories
+Paella (var221),16.7,36.4,9.4,1.6,2.9,319.6,High Calories
+Flaxseeds (var137),4.8,8.2,11.6,6.3,0.4,144.0,Medium Calories
+Whole Milk,3.4,5.0,3.7,0.0,5.1,61.0,Low Calories
+Boiled Egg,6.0,0.6,5.0,0.0,0.6,78.0,Low Calories
+Cucumber (var228),0.6,3.3,0.1,0.5,1.8,13.9,Low Calories
+Coconut Meat,3.3,15.2,33.5,9.0,6.2,354.0,High Calories
+Apple Juice (var39),0.1,12.3,0.1,0.1,10.9,47.9,Low Calories
+Kale (var223),2.7,9.2,0.5,3.4,2.4,45.4,Low Calories
+Pomegranate,1.7,18.7,1.2,4.0,13.7,83.0,Low Calories
+Chicken Tikka (var112),26.4,4.7,9.6,1.0,2.9,230.1,Medium Calories
+Lobster (var122),21.3,1.4,0.9,0.0,0.0,108.2,Low Calories
+Ice Cream Scoop,3.5,24.0,7.0,0.5,21.0,173.0,Medium Calories
+Lasagna (var91),15.6,34.2,13.4,2.7,4.7,306.5,High Calories
+Granola Bar (var19),3.8,34.5,7.7,2.3,15.6,229.1,Medium Calories
+Yogurt Parfait (var121),8.5,26.1,5.2,1.4,19.2,178.3,Medium Calories
+Chicken Fried Rice,12.0,32.0,8.0,1.5,2.0,250.0,Medium Calories
+Spaghetti Bolognese,20.0,45.0,12.0,3.0,5.0,370.0,High Calories
+Green Tea (var213),0.0,0.0,0.0,0.0,0.0,2.1,Low Calories
+White Rice (var125),2.6,27.1,0.3,0.4,0.1,136.9,Medium Calories
+Bell Pepper,1.0,6.0,0.3,2.1,4.2,31.0,Low Calories
+Cottage Cheese (var254),10.7,3.7,4.0,0.0,2.9,105.5,Low Calories
+Fried Rice (var71),4.8,29.1,5.3,1.1,1.4,185.5,Medium Calories
+Lemon (var37),1.2,9.0,0.3,2.6,2.6,28.2,Low Calories
+Fruit Salad (var27),1.1,15.2,0.3,2.1,13.5,66.3,Low Calories
+Buffalo Wings,24.0,2.0,18.0,0.0,2.0,270.0,High Calories
+French Fries,3.4,41.0,15.0,3.8,0.3,312.0,High Calories
+Chocolate Cake (var10),4.6,56.4,21.2,2.1,39.6,447.8,High Calories
+Couscous,6.0,36.0,0.6,2.4,0.4,176.0,Medium Calories
+Apple Pie (var110),3.1,40.2,12.5,1.9,18.4,265.0,High Calories
+Rice Cakes,2.5,23.0,0.7,0.4,0.3,105.0,Low Calories
+White Rice (var21),2.5,29.3,0.3,0.4,0.1,124.2,Medium Calories
+Gyoza (var17),5.9,15.3,5.4,1.0,1.6,141.9,Medium Calories
+Fig (var207),0.7,18.7,0.3,3.1,17.3,71.7,Low Calories
+Cottage Cheese,11.0,3.4,4.3,0.0,2.7,98.0,Low Calories
+Beef Ribs,25.0,0.0,22.0,0.0,0.0,301.0,High Calories
+Kimchi (var119),2.1,4.2,0.5,2.0,2.1,24.5,Low Calories
+Pumpkin,1.0,6.5,0.1,0.5,2.8,26.0,Low Calories
+Chicken Breast,31.0,0.0,3.6,0.0,0.0,165.0,Medium Calories
+Beetroot (var260),1.8,10.3,0.2,2.7,7.2,40.6,Low Calories
+Lentil Soup (var61),9.7,18.5,1.4,7.3,2.9,122.7,Medium Calories
+Mac and Cheese,12.0,48.0,16.0,2.0,6.0,380.0,High Calories
+Brownie,4.0,42.0,18.0,1.5,30.0,340.0,High Calories
+Waldorf Salad,3.0,16.0,9.0,2.5,9.0,155.0,Medium Calories
+Cucumber,0.7,3.6,0.1,0.5,1.7,15.0,Low Calories
+Fig,0.8,19.2,0.3,2.9,16.3,74.0,Low Calories
+Chicken Curry (var55),21.5,8.2,13.1,1.6,2.9,254.9,Medium Calories
+Crepe,6.0,28.0,7.0,1.0,7.0,196.0,Medium Calories
+Chia Seeds,5.0,12.0,10.0,10.6,0.0,138.0,Medium Calories
+Black Coffee (var269),0.3,0.0,0.0,0.0,0.0,5.2,Low Calories
+Beer (330ml),1.6,13.0,0.0,0.0,0.0,153.0,Medium Calories
+Pad Thai (var43),14.7,39.2,9.5,2.1,4.6,309.3,High Calories
+Pho (var56),16.1,33.1,2.8,1.4,2.8,205.0,Medium Calories
+Tomato,0.9,3.9,0.2,1.2,2.6,18.0,Low Calories
+Black Coffee (var12),0.3,0.0,0.0,0.0,0.0,4.9,Low Calories
+Taco (var51),10.4,19.2,9.4,2.2,1.9,209.1,Medium Calories
+Fried Chicken (var216),29.3,11.5,16.0,0.8,0.2,310.4,High Calories
+Grapes,0.7,18.1,0.2,0.9,15.5,69.0,Low Calories
+Chicken Curry,20.0,8.0,14.0,1.5,3.0,240.0,Medium Calories
+Pepperoni Pizza,15.0,37.0,14.0,2.2,3.8,340.0,High Calories
+Dates,1.8,75.0,0.2,6.7,63.4,277.0,High Calories
+Green Salad (var252),2.1,5.2,0.3,2.1,2.4,28.0,Low Calories
+Tofu Stir Fry (var147),12.3,15.8,8.2,2.9,4.2,191.5,Medium Calories
+Strawberry,0.8,7.7,0.4,2.0,4.9,32.0,Low Calories
+Sushi Rice (var8),3.2,38.8,0.5,0.5,1.5,179.4,Medium Calories
+Pain au Chocolat (var195),5.8,35.8,16.9,1.4,14.1,329.1,High Calories
+Apple Pie,3.0,38.0,12.0,2.0,18.0,277.0,High Calories
+Oysters,9.0,6.0,3.0,0.0,0.5,90.0,Low Calories
+Lemon (var108),1.1,9.8,0.3,2.9,2.6,30.7,Low Calories
+Shrimp (var218),22.7,1.0,1.8,0.0,0.0,122.7,Low Calories
+Cauliflower,1.9,5.0,0.3,2.0,1.9,25.0,Low Calories
+Beef Ribs (var227),26.4,0.0,22.9,0.0,0.0,294.7,High Calories
+Pepperoni Pizza (var261),14.2,37.9,13.1,2.3,4.0,316.8,High Calories
+Onion,1.1,9.3,0.1,1.7,4.2,40.0,Low Calories
+Pineapple,0.5,13.1,0.1,1.4,9.9,50.0,Low Calories
+Grapes (var243),0.7,18.6,0.2,1.0,14.4,63.5,Low Calories
+Sushi Roll,9.0,28.0,2.5,1.5,2.0,175.0,Medium Calories
+Asparagus,2.2,3.9,0.1,2.1,1.9,20.0,Low Calories
+Guacamole,2.0,9.0,15.0,6.7,0.9,150.0,Medium Calories
+Baguette (var279),4.3,28.0,0.6,0.9,1.0,124.4,Medium Calories
+Chicken Alfredo,22.0,42.0,18.0,2.0,3.0,420.0,High Calories
+Roasted Chicken,27.0,0.0,7.4,0.0,0.0,187.0,Medium Calories
+Tagine,20.0,22.0,10.0,3.5,5.0,260.0,High Calories
+Almond Butter (var163),19.5,20.0,48.8,10.8,4.2,571.1,High Calories
+Kimchi,2.0,4.0,0.5,2.0,2.0,23.0,Low Calories
+Lasagna Veggie,9.0,33.0,10.0,3.5,5.0,260.0,High Calories
+Beef Stew (var159),18.7,15.6,7.7,2.6,3.9,216.9,Medium Calories
+French Toast (var180),9.7,36.1,11.3,1.4,12.5,258.0,High Calories
+Egg Salad,10.0,4.0,12.0,0.5,2.0,165.0,Medium Calories
+Peanuts (var194),27.8,14.9,51.6,7.5,4.1,531.0,High Calories
+Almond Butter (var65),22.2,20.1,52.3,9.2,4.8,577.1,High Calories
+Cauliflower (var244),1.8,4.7,0.3,2.1,2.0,23.5,Low Calories
+Pasta Salad,6.0,30.0,6.0,2.5,3.0,200.0,Medium Calories
+Lasagna (var155),16.8,31.1,14.5,2.7,4.8,310.5,High Calories
+Macarons,3.0,35.0,8.0,0.5,32.0,220.0,Medium Calories
+Walnuts,15.0,14.0,65.0,6.7,2.6,654.0,High Calories
+Cinnamon Roll,6.0,56.0,14.0,1.5,28.0,380.0,High Calories
+Chicken Tikka (var283),26.7,4.8,9.7,1.0,3.2,214.8,Medium Calories
+Lettuce (var165),1.4,3.0,0.2,1.2,1.8,16.6,Low Calories
+Spinach (var190),2.8,3.3,0.4,2.0,0.4,21.5,Low Calories
+Black Bean Bowl (var62),12.4,23.5,4.1,7.4,2.8,178.1,Medium Calories
+Calamari,15.0,12.0,6.0,0.5,0.5,175.0,Medium Calories
+Apple Pie (var38),3.2,40.5,11.3,2.0,16.8,255.9,High Calories
+Potato Chips,7.0,51.0,35.0,4.5,0.3,536.0,High Calories
+Smoothie,3.0,30.0,1.0,3.0,22.0,136.0,Medium Calories
+Pretzels,9.0,75.0,4.0,3.0,4.0,380.0,High Calories
+Pretzels (var157),9.2,78.8,3.9,3.1,3.7,391.0,High Calories
+Chicken Curry (var257),18.5,8.4,14.6,1.5,3.1,252.0,Medium Calories
+Toast with Butter,5.0,26.0,8.0,1.0,2.0,196.0,Medium Calories
+Beef Ribs (var35),25.9,0.0,21.1,0.0,0.0,285.8,High Calories
+Garlic Bread,5.0,30.0,10.0,1.5,2.0,235.0,Medium Calories
+Ciabatta,4.5,22.0,1.5,1.0,0.5,115.0,Low Calories
+Tofu Stir Fry,12.0,15.0,8.0,3.0,4.0,185.0,Medium Calories
+Brown Rice (var18),2.5,23.8,1.0,1.8,0.3,113.5,Low Calories
+Granola,8.0,60.0,10.0,5.0,20.0,359.0,High Calories
+Garlic (var268),6.9,31.2,0.5,2.2,0.9,137.2,Medium Calories
+Green Tea (var148),0.0,0.0,0.0,0.0,0.0,1.9,Low Calories
+Green Tea (var40),0.0,0.0,0.0,0.0,0.0,2.1,Low Calories
+Chicken Quesadilla,22.0,36.0,16.0,2.0,2.0,380.0,High Calories
+Corn Dog (var100),5.7,23.5,14.5,1.1,4.9,258.3,Medium Calories
+French Fries (var89),3.5,43.7,15.4,4.0,0.3,326.1,High Calories
+Crackers (var45),3.9,21.1,5.3,1.0,1.9,157.4,Medium Calories
+Ground Beef (var144),24.0,0.0,19.1,0.0,0.0,280.5,High Calories
+Lobster (var189),21.2,1.6,0.9,0.0,0.0,94.7,Low Calories
+Granola (var15),7.4,56.1,10.4,4.9,21.1,374.6,High Calories
+Cheesecake (var143),6.1,34.0,20.7,0.5,23.8,415.2,High Calories
+Fried Shrimp (var24),17.3,14.9,9.5,0.5,0.5,210.1,Medium Calories
+Almonds (var172),20.4,20.4,51.5,11.8,4.6,594.7,High Calories
+Waldorf Salad (var64),3.1,15.4,8.5,2.4,9.3,166.0,Medium Calories
+Zucchini,1.2,3.1,0.3,1.0,2.5,17.0,Low Calories
+Quinoa Bowl,12.0,30.0,7.0,5.0,3.0,230.0,Medium Calories
+Penne Arrabiata,7.0,42.0,5.0,3.0,4.0,245.0,Medium Calories
+Beetroot (var154),1.6,9.5,0.2,3.0,7.2,40.0,Low Calories
+Pineapple (var34),0.5,13.7,0.1,1.3,9.6,52.8,Low Calories
+Crackers (var229),4.1,21.6,4.7,0.9,1.9,157.2,Medium Calories
+Cereal with Milk (var76),9.2,44.0,3.8,2.9,15.4,239.9,High Calories
+Tiramisu,6.0,32.0,16.0,0.5,22.0,295.0,High Calories
+Mussels,18.0,3.7,2.2,0.0,0.0,105.0,Low Calories
+Black Coffee,0.3,0.0,0.0,0.0,0.0,5.0,Low Calories
+Hot Dog (var226),10.3,19.0,14.1,0.8,3.9,229.9,Medium Calories
+Mango,0.8,15.0,0.4,1.6,13.7,60.0,Low Calories
+Biryani (var150),17.5,42.4,14.6,2.1,3.7,352.5,High Calories
+Oatmeal (var136),5.7,26.1,3.5,3.7,0.5,170.1,Medium Calories
+Whole Wheat Bread (var128),3.9,12.8,1.0,1.9,1.7,77.0,Low Calories
+Cheese Sticks,7.0,7.0,11.0,0.5,0.5,163.0,Medium Calories
+Almonds,21.0,22.0,49.0,12.5,4.4,579.0,High Calories
+Injera,6.0,50.0,0.8,2.5,1.5,233.0,Medium Calories
+Chocolate Cake (var183),5.3,51.4,18.8,1.8,40.0,410.4,High Calories
+Spring Roll,5.0,22.0,7.0,1.5,2.0,165.0,Medium Calories
+Brioche (var239),8.4,36.9,12.9,1.0,9.3,335.2,High Calories
+Pear,0.4,15.2,0.1,3.1,9.8,57.0,Low Calories
+Broccoli (var170),2.9,7.2,0.4,2.5,1.8,33.2,Low Calories
+Lobster,22.0,1.5,0.9,0.0,0.0,102.0,Low Calories
+Smoothie Bowl,5.0,42.0,4.0,4.0,28.0,224.0,Medium Calories
+Kale,2.9,8.8,0.5,3.6,2.3,43.0,Low Calories
+Coconut Meat (var104),3.1,15.6,36.0,9.6,6.0,346.0,High Calories
+Brioche,8.0,40.0,14.0,1.0,10.0,318.0,High Calories
+Dolma (var259),3.8,18.6,6.2,2.1,1.5,153.1,Medium Calories
+Mac and Cheese (var86),11.7,44.5,17.0,1.9,5.7,404.6,High Calories
+Greek Salad (var264),3.7,7.7,10.7,2.4,4.1,149.1,Medium Calories
+Chickpea Curry,10.0,22.0,6.0,6.5,4.0,190.0,Medium Calories
+Chocolate Cake (var87),5.2,52.3,21.0,1.9,36.4,459.6,High Calories
+Avocado Toast (var206),8.6,26.3,13.4,5.9,1.9,252.3,High Calories
+Popcorn,3.0,23.0,4.0,4.5,0.3,138.0,Medium Calories
+Chicken Fried Rice (var182),11.1,30.8,7.5,1.6,2.1,268.4,Medium Calories
+Nachos,4.0,18.0,10.0,1.5,1.0,176.0,Medium Calories
+Scrambled Eggs (var237),14.7,1.6,9.8,0.0,1.2,156.2,Medium Calories
+Crackers (var77),4.2,20.8,4.7,1.0,1.9,143.3,Medium Calories
+Beef Tacos,16.0,20.0,10.0,2.0,2.0,243.0,Medium Calories
+Chocolate Mousse (var158),5.2,28.7,14.4,1.1,20.6,243.6,High Calories
+Chocolate Milk,8.0,26.0,5.0,1.0,24.0,190.0,Medium Calories
+Tortellini,14.0,40.0,10.0,2.0,3.0,310.0,High Calories
+Garlic Bread (var29),4.9,27.7,9.8,1.5,1.9,243.2,Medium Calories
+Chicken Curry (var232),18.5,8.2,14.9,1.6,3.1,222.2,Medium Calories
+Coconut Water,0.7,9.0,0.2,1.1,6.0,46.0,Low Calories
+French Fries (var197),3.6,43.8,15.6,3.7,0.3,300.7,High Calories
+Beef Meatballs,18.0,7.0,14.0,0.5,2.0,226.0,Medium Calories
+Gyoza,6.0,16.0,5.0,1.0,1.5,135.0,Medium Calories
+Veggie Buddha Bowl,10.0,38.0,9.0,7.0,6.0,270.0,High Calories
+Pumpkin (var36),1.0,6.7,0.1,0.5,3.0,27.6,Low Calories
+Lobster (var95),21.5,1.5,0.8,0.0,0.0,108.7,Low Calories
+Tuna Salad (var88),20.6,5.3,10.7,1.0,2.3,178.3,Medium Calories
+Mango (var141),0.8,15.6,0.4,1.7,14.1,61.8,Low Calories
+Fish & Chips (var176),18.7,40.7,19.3,2.4,1.1,391.1,High Calories
+Sourdough (var185),4.2,21.3,0.6,0.8,0.9,101.7,Low Calories
+Waffles (var74),5.8,38.8,9.8,1.3,10.2,265.3,High Calories
+Lasagna,16.0,32.0,14.0,2.5,5.0,325.0,High Calories
+Doughnut (var92),4.2,32.2,13.6,0.8,13.4,262.9,High Calories
+Blueberry (var13),0.7,14.8,0.3,2.5,9.7,60.1,Low Calories
+Lentil Soup (var208),9.6,21.3,1.5,7.2,2.8,136.5,Medium Calories
+Granola (var9),7.7,61.8,9.4,5.4,20.4,379.5,High Calories
+White Rice,2.7,28.0,0.3,0.4,0.1,130.0,Medium Calories
+Risotto (var210),6.6,36.1,7.7,1.0,2.1,240.7,Medium Calories
+Chocolate Cake (var79),5.3,58.4,19.4,1.9,35.7,400.2,High Calories
+Greek Yogurt (var234),10.6,3.7,0.4,0.0,3.3,56.6,Low Calories
+Couscous (var166),5.8,38.8,0.6,2.2,0.4,186.6,Medium Calories
+Sushi Roll (var81),8.5,29.1,2.4,1.6,2.1,170.9,Medium Calories
+Beef Burger (var145),27.1,42.1,20.8,2.1,7.3,447.2,High Calories
+Broccoli (var84),2.6,6.7,0.4,2.7,1.6,34.7,Low Calories
+Tofu Stir Fry (var186),11.1,15.8,7.4,3.1,3.8,177.6,Medium Calories
+Fried Rice (var130),4.4,32.5,5.9,1.0,1.4,209.1,Medium Calories
+Grilled Chicken,31.0,0.0,3.6,0.0,0.0,165.0,Medium Calories
+Pad Thai,15.0,42.0,10.0,2.0,5.0,330.0,High Calories
+Peanuts (var97),26.8,16.5,51.3,7.6,4.1,591.3,High Calories
+Hummus (var222),4.8,13.1,8.5,4.2,2.1,157.2,Medium Calories
+Chicken Salad (var277),26.2,8.4,7.8,2.4,2.8,219.6,Medium Calories
+Scone (var271),4.8,40.8,12.7,1.4,10.3,264.7,High Calories
+Mussels (var212),18.8,3.5,2.3,0.0,0.0,107.9,Low Calories
+Onion (var23),1.0,8.9,0.1,1.8,4.4,43.2,Low Calories
+Meatloaf (var101),16.6,13.3,14.4,1.0,5.3,250.0,High Calories
+Baguette,4.0,26.0,0.6,0.8,1.0,120.0,Medium Calories
+Sushi Rice,3.0,38.0,0.5,0.5,1.5,168.0,Medium Calories
+Lentil Soup,9.0,20.0,1.5,7.0,3.0,130.0,Medium Calories
+Gyoza (var48),6.2,16.9,5.3,0.9,1.4,131.6,Medium Calories
+Whole Milk (var22),3.3,5.3,3.8,0.0,4.8,65.5,Low Calories
+Chicken Tikka,28.0,5.0,10.0,1.0,3.0,220.0,Medium Calories
+Chicken Salad,25.0,8.0,8.0,2.5,3.0,204.0,Medium Calories
+Pineapple (var139),0.5,12.2,0.1,1.5,9.4,46.4,Low Calories
+Tortellini (var14),13.7,38.1,9.3,1.9,2.8,317.1,High Calories
+Ciabatta (var192),4.2,23.4,1.6,1.0,0.5,110.5,Low Calories
+Boiled Egg (var187),6.4,0.6,5.4,0.0,0.6,81.6,Low Calories
+Ground Beef,26.0,0.0,20.0,0.0,0.0,289.0,High Calories
+Paella (var75),17.1,37.4,10.6,1.5,3.2,278.1,High Calories
+Lobster (var201),23.6,1.5,0.8,0.0,0.0,97.5,Low Calories
+Clam Chowder,9.0,14.0,5.0,0.5,2.5,160.0,Medium Calories
+Peach (var160),0.9,8.8,0.3,1.6,7.9,41.4,Low Calories
+Beetroot (var115),1.6,9.8,0.2,3.0,7.3,44.6,Low Calories
+Biryani,18.0,40.0,14.0,2.0,4.0,375.0,High Calories
+Chocolate Cake (var242),5.2,52.2,21.1,2.1,36.4,419.0,High Calories
+Pizza Slice,12.0,36.0,10.0,2.4,3.6,285.0,High Calories
+Injera (var250),5.6,53.0,0.8,2.7,1.6,225.3,Medium Calories
+Waffles,6.0,36.0,10.0,1.2,10.0,250.0,High Calories
+Moussaka (var73),16.4,16.8,13.2,2.7,3.7,250.0,High Calories
+Coca Cola (330ml),0.0,35.0,0.0,0.0,35.0,139.0,Medium Calories
+Shawarma (var32),23.1,28.2,15.2,1.9,2.9,378.8,High Calories
+Green Salad,2.0,5.0,0.3,2.0,2.5,30.0,Low Calories
+Creme Brulee (var173),4.8,22.5,16.6,0.0,19.3,250.0,High Calories
+Beef Jerky,33.0,3.0,7.0,0.5,3.0,206.0,Medium Calories
+Kiwi,1.1,15.0,0.5,3.0,9.0,61.0,Low Calories
+Lettuce,1.4,2.9,0.2,1.3,1.9,17.0,Low Calories
+Mushroom,3.1,3.3,0.3,1.0,2.0,22.0,Low Calories
+Scone,5.0,38.0,12.0,1.5,10.0,280.0,High Calories
+Fettuccine Alfredo,16.0,45.0,22.0,2.0,3.0,450.0,High Calories
+Cheese Sticks (var188),7.3,6.8,10.2,0.5,0.5,168.0,Medium Calories
+Pear (var132),0.4,15.6,0.1,2.9,9.2,52.6,Low Calories
+Cheesecake (var11),5.6,33.5,22.6,0.5,25.9,381.5,High Calories
+Red Wine (150ml),0.1,4.0,0.0,0.0,1.0,125.0,Medium Calories
+Onion Rings,4.0,31.0,15.0,2.0,3.0,275.0,High Calories
+Onion Rings (var30),4.3,33.5,13.9,2.1,2.8,262.8,High Calories
+Avocado (var274),2.1,8.6,14.2,7.1,0.7,167.2,Medium Calories
+Asparagus (var168),2.2,3.8,0.1,2.2,2.0,18.7,Low Calories
+Tom Yum Soup,8.0,6.0,3.0,0.5,2.0,80.0,Low Calories
+Double Cheeseburger,30.0,46.0,28.0,2.0,9.0,560.0,High Calories
+Coconut Water (var288),0.7,8.5,0.2,1.2,6.5,49.4,Low Calories
+Spaghetti Bolognese (var211),19.0,46.1,11.4,2.8,5.2,341.1,High Calories
+Peanut Butter,25.0,20.0,50.0,6.0,9.0,588.0,High Calories
+Spring Roll (var72),5.2,20.8,6.6,1.6,2.1,151.9,Medium Calories
+Chicken Alfredo (var44),20.4,39.0,18.9,2.0,3.1,449.8,High Calories
+Biryani (var202),17.3,41.4,13.7,1.9,3.7,347.3,High Calories
+Watermelon,0.6,7.6,0.2,0.4,6.2,30.0,Low Calories
+Calamari (var46),15.5,12.9,5.8,0.5,0.5,165.8,Medium Calories
+Onion Rings (var238),4.3,29.0,14.3,1.9,2.9,280.7,High Calories
+Tuna Steak,29.0,0.0,5.0,0.0,0.0,184.0,Medium Calories
+Chicken Curry (var16),18.7,8.2,14.9,1.4,3.2,233.7,Medium Calories
+French Toast (var219),8.7,32.7,11.3,1.4,11.2,267.7,High Calories
+Latte (var3),8.2,14.7,6.2,0.0,13.6,149.8,Medium Calories
+Hummus Plate,8.0,30.0,12.0,8.0,3.0,260.0,High Calories
+Lemonade,0.1,11.0,0.2,0.1,10.0,41.0,Low Calories
+Smoothie (var82),3.1,31.6,0.9,2.8,23.7,132.2,Medium Calories
+Smoothie Bowl (var5),4.9,43.2,3.8,3.8,27.3,207.1,Medium Calories
+Chocolate Mousse,5.0,28.0,14.0,1.0,22.0,256.0,High Calories
+Chicken Nuggets,15.0,17.0,12.0,0.6,0.5,234.0,Medium Calories
+Corn,3.3,19.0,1.4,2.7,3.2,86.0,Low Calories
+Chicken Curry (var57),20.4,8.5,14.8,1.6,3.2,249.4,Medium Calories
+Egg Salad (var117),9.5,4.3,12.9,0.5,2.1,160.2,Medium Calories
+Edamame,12.0,8.0,5.0,5.0,2.0,122.0,Low Calories
+Cheesecake (var236),5.7,38.0,22.5,0.5,26.0,374.3,High Calories
+Garlic,6.4,33.1,0.5,2.1,1.0,149.0,Medium Calories
+Beetroot (var214),1.6,10.6,0.2,2.6,7.4,40.0,Low Calories
+Hummus Plate (var20),8.4,30.9,11.4,7.8,2.8,277.9,High Calories
+Watermelon (var50),0.6,7.1,0.2,0.4,5.9,28.5,Low Calories
+Greek Yogurt (var78),9.4,3.8,0.4,0.0,3.0,57.2,Low Calories
+Sourdough,4.0,20.0,0.6,0.8,0.8,99.0,Low Calories
+Protein Shake (var215),31.7,14.2,4.8,1.5,7.7,244.7,Medium Calories
+Pasta Carbonara,18.0,46.0,18.0,2.0,2.0,420.0,High Calories
+Fruit Salad,1.0,16.0,0.3,2.0,13.0,70.0,Low Calories
+Paella,18.0,35.0,10.0,1.5,3.0,302.0,High Calories
+Meatloaf,18.0,14.0,15.0,1.0,5.0,265.0,High Calories
+Pasta Carbonara (var266),18.7,43.7,19.1,1.9,2.0,392.4,High Calories
+Blueberry,0.7,14.5,0.3,2.4,10.0,57.0,Low Calories
+Fish & Chips (var116),16.9,44.1,19.2,2.4,1.0,431.1,High Calories
+Spinach (var253),3.1,3.7,0.4,2.1,0.4,23.9,Low Calories
+Panna Cotta,3.0,25.0,12.0,0.0,22.0,225.0,Medium Calories
+Tiramisu (var90),6.2,34.6,17.2,0.5,20.3,317.1,High Calories
+Avocado,2.0,9.0,15.0,6.7,0.7,160.0,Medium Calories
+Hummus,5.0,14.0,8.0,4.0,2.0,166.0,Medium Calories
+Beef Burger,28.0,40.0,22.0,2.0,7.0,480.0,High Calories
+Nachos (var169),4.2,17.6,9.6,1.4,0.9,184.0,Medium Calories
+Bell Pepper (var258),1.1,5.7,0.3,2.0,4.3,30.2,Low Calories
+Shrimp (var193),25.7,0.8,1.6,0.0,0.0,127.7,Low Calories
+Kiwi (var6),1.0,15.4,0.5,3.1,9.4,57.1,Low Calories
+Veggie Buddha Bowl (var69),10.3,40.7,9.4,6.8,6.3,262.5,High Calories
+Jello (var224),1.7,17.2,0.1,0.0,16.8,74.0,Low Calories
+Pain au Chocolat (var220),5.5,35.6,18.7,1.4,14.2,324.9,High Calories
+Quinoa Bowl (var127),12.7,27.8,7.4,4.8,3.1,241.5,Medium Calories
+Orange (var26),1.0,12.7,0.1,2.6,9.7,45.1,Low Calories
+Flaxseeds,5.0,8.5,12.0,6.6,0.4,150.0,Medium Calories
+Baguette (var2),3.8,24.5,0.6,0.8,1.0,116.8,Medium Calories
+Mushroom (var85),2.9,3.4,0.3,1.1,2.1,23.5,Low Calories
+Caesar Salad (var247),7.8,11.4,13.2,2.6,2.8,196.7,Medium Calories
+Banana (var41),1.1,24.5,0.3,2.5,11.7,95.1,Low Calories
+Granola (var278),8.6,57.5,9.2,4.7,20.9,330.5,High Calories
+Cinnamon Roll (var276),6.4,53.3,14.8,1.6,30.1,390.4,High Calories
+Greek Salad (var93),3.8,8.4,10.7,2.7,4.6,129.7,Medium Calories
+Couscous (var140),6.2,37.7,0.6,2.5,0.4,182.3,Medium Calories
+Risotto (var59),7.4,32.5,7.7,1.1,2.0,223.1,Medium Calories
+Black Bean Bowl,12.0,22.0,4.0,8.0,3.0,170.0,Medium Calories
+Whole Wheat Bread,4.0,12.0,1.1,1.9,1.6,82.0,Low Calories
+Hot Dog,10.0,18.0,15.0,0.8,4.0,242.0,Medium Calories
+Falafel Wrap (var7),14.5,39.6,12.7,5.2,3.2,295.8,High Calories
+Papaya (var191),0.5,10.5,0.1,1.6,8.0,40.1,Low Calories
+Caprese Salad,8.0,4.0,12.0,0.5,3.0,154.0,Medium Calories
+Smoothie (var99),3.1,27.8,1.0,2.9,22.7,144.9,Medium Calories
+Cod (var49),19.0,0.0,0.7,0.0,0.0,76.7,Low Calories
+Fried Shrimp,18.0,14.0,10.0,0.5,0.5,222.0,Medium Calories
+Taco,11.0,18.0,9.0,2.0,2.0,200.0,Medium Calories
+Beef Meatballs (var179),18.9,7.5,14.3,0.5,2.0,238.6,Medium Calories
+Banana,1.1,23.0,0.3,2.6,12.0,89.0,Low Calories
+Spring Roll (var231),4.9,22.9,7.3,1.6,2.1,173.3,Medium Calories
+Granola Bar (var272),4.2,31.2,8.3,2.7,15.0,228.1,Medium Calories
+Shawarma,22.0,30.0,16.0,2.0,3.0,355.0,High Calories
+Coleslaw (var209),1.6,11.4,6.5,1.9,6.5,98.2,Low Calories
+Muffin,4.0,48.0,12.0,1.5,28.0,313.0,High Calories
+Almond Butter,21.0,19.0,50.0,10.0,4.5,614.0,High Calories
+Cabbage,1.3,5.8,0.1,2.5,3.2,25.0,Low Calories
+Red Wine (150ml) (var53),0.1,3.7,0.0,0.0,1.0,115.0,Medium Calories
+Doughnut (var217),4.1,29.5,13.1,0.9,12.5,289.4,High Calories
+Gyoza (var156),5.7,15.4,5.4,1.0,1.4,137.8,Medium Calories
+Energy Drink,0.8,28.0,0.1,0.0,26.0,110.0,Medium Calories
+Yogurt Parfait (var129),8.4,29.2,5.3,1.4,20.6,180.4,Medium Calories
+Chicken Tikka (var263),26.1,4.7,10.4,1.0,2.9,210.8,Medium Calories
+Corn Dog,6.0,22.0,14.0,1.0,5.0,241.0,Medium Calories
+Potato Chips (var135),6.7,54.3,34.1,4.2,0.3,505.0,High Calories
+Lemon (var54),1.0,8.9,0.3,2.9,2.6,26.9,Low Calories
+Chicken Nuggets (var31),14.7,16.4,11.6,0.6,0.5,243.5,Medium Calories
+Papaya,0.5,11.0,0.1,1.7,7.8,43.0,Low Calories
+Pita Bread (var105),5.2,32.0,1.1,1.4,0.7,172.5,Medium Calories
+Green Tea,0.0,0.0,0.0,0.0,0.0,2.0,Low Calories
+Ground Beef (var177),24.7,0.0,20.6,0.0,0.0,296.9,High Calories
+Scone (var63),5.4,35.1,12.6,1.6,9.3,264.1,High Calories
+Pita Bread,5.0,33.0,1.2,1.5,0.8,165.0,Medium Calories
+Jello (var118),1.7,18.7,0.1,0.0,14.9,86.2,Low Calories
+Cucumber (var282),0.7,3.5,0.1,0.5,1.8,14.0,Low Calories
+Risotto,7.0,34.0,8.0,1.0,2.0,235.0,Medium Calories
+Pomegranate (var96),1.8,18.3,1.2,3.9,12.8,80.5,Low Calories
+Fish Tacos (var270),19.2,31.9,10.8,2.8,3.8,274.1,High Calories
+Beetroot (var109),1.7,9.4,0.2,3.0,6.5,40.4,Low Calories
+Risotto (var33),7.5,32.6,7.5,1.0,2.1,223.6,Medium Calories
+Chocolate Cake,5.0,55.0,20.0,2.0,38.0,430.0,High Calories
+Avocado Toast (var153),7.4,30.2,14.6,5.6,1.9,276.8,High Calories
+Falafel Wrap,14.0,38.0,12.0,5.0,3.0,315.0,High Calories
+Grilled Chicken (var246),31.9,0.0,3.8,0.0,0.0,161.4,Medium Calories
+Dolma,4.0,18.0,6.0,2.0,1.5,145.0,Medium Calories
+Strawberry (var235),0.9,7.5,0.4,1.9,4.5,30.0,Low Calories
+Nicoise Salad,15.0,14.0,12.0,3.0,4.0,230.0,Medium Calories
+Ground Beef (var286),27.7,0.0,20.5,0.0,0.0,277.7,High Calories
+Caesar Salad,8.0,12.0,14.0,2.5,3.0,210.0,Medium Calories
+Pain au Chocolat,6.0,38.0,18.0,1.5,15.0,340.0,High Calories
+Doughnut,4.0,31.0,14.0,0.8,13.0,269.0,High Calories
+Fish & Chips,18.0,42.0,20.0,2.5,1.0,420.0,High Calories
+Watermelon (var134),0.6,8.0,0.2,0.4,6.4,28.1,Low Calories
+Mushroom (var25),3.0,3.4,0.3,1.1,2.1,22.9,Low Calories
+Mussels (var42),17.3,3.9,2.1,0.0,0.0,108.1,Low Calories
+Spinach,2.9,3.6,0.4,2.2,0.4,23.0,Low Calories
+Crepe (var103),5.8,26.3,6.6,0.9,6.7,190.2,Medium Calories
+French Toast (var249),9.4,36.8,10.2,1.4,11.2,296.2,High Calories
+White Bread Slice,3.0,14.0,1.0,0.6,1.4,79.0,Low Calories
+Smoothie (var66),3.1,32.1,0.9,2.9,21.2,132.6,Medium Calories
+Beef Jerky (var233),31.0,3.2,7.4,0.5,3.2,192.1,Medium Calories
+Coleslaw,1.5,12.0,6.0,2.0,7.0,105.0,Low Calories
+Hummus (var175),5.2,13.0,7.6,3.9,2.1,160.7,Medium Calories
+Macarons (var83),3.2,35.7,8.6,0.5,34.3,226.8,Medium Calories
+Beef Jerky (var203),31.0,2.9,7.5,0.5,3.2,216.0,Medium Calories
+Potato Chips (var133),7.3,54.2,33.0,4.3,0.3,547.1,High Calories
+Papaya (var47),0.5,11.7,0.1,1.8,7.4,40.4,Low Calories
+Pear (var98),0.4,16.1,0.1,2.9,9.2,60.9,Low Calories
+Peanuts,26.0,16.0,49.0,8.0,4.0,567.0,High Calories
+Brown Rice,2.6,23.0,0.9,1.8,0.3,111.0,Low Calories
+Cashews,18.0,30.0,44.0,3.3,5.9,553.0,High Calories
+Pasta Carbonara (var149),17.1,47.5,19.2,2.2,1.9,397.8,High Calories
+Grilled Salmon,27.0,0.0,12.0,0.0,0.0,220.0,Medium Calories
+Pumpkin (var162),0.9,6.8,0.1,0.5,2.9,24.1,Low Calories
+Latte,8.0,14.0,6.0,0.0,13.0,142.0,Medium Calories
+Miso Soup (var248),5.1,6.5,1.4,1.0,1.9,62.6,Low Calories
+Pho (var120),14.6,36.2,3.2,1.4,2.9,229.0,Medium Calories
+Oatmeal (var4),6.3,28.5,3.8,3.9,0.5,167.3,Medium Calories
+Double Cheeseburger (var256),30.8,44.8,29.1,1.9,8.3,545.5,High Calories
+Grilled Steak,31.0,0.0,15.0,0.0,0.0,271.0,High Calories
+Mango (var289),0.9,15.7,0.4,1.6,13.0,62.2,Low Calories
+Broccoli,2.8,7.0,0.4,2.6,1.7,34.0,Low Calories
+Greek Salad,4.0,8.0,10.0,2.5,4.5,140.0,Medium Calories
+Pancakes,6.0,38.0,5.0,1.0,10.0,227.0,Medium Calories
+Fish Tacos,18.0,30.0,10.0,3.0,4.0,290.0,High Calories
+Cherry (var60),1.1,12.5,0.2,1.7,8.1,48.9,Low Calories
+Peach (var138),0.9,10.1,0.3,1.4,8.6,42.0,Low Calories
+Peach (var225),0.9,9.3,0.3,1.6,7.7,37.7,Low Calories
+Crab,19.0,0.0,1.8,0.0,0.0,97.0,Low Calories
